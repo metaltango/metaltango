@@ -1,6 +1,6 @@
 <div align='center'> 
 <img align="right" width="400" src="https://files.catbox.moe/87bc0z.png" /> 
-<img align="left" width="400" src="https://files.catbox.moe/hutwdu.png" /> 
+<img align="center" width="250" src="https://files.catbox.moe/0pbilr.png" /> 
 <br>
       <img align="center" width="300" src="https://files.catbox.moe/rk5h2o.gif" " />  <a href="https://baroness.atabook.org/"> <img align="left" width="100" src="https://files.catbox.moe/wi7xa5.png" " /> 
 <br>
