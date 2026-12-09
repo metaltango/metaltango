@@ -1,5 +1,6 @@
 <div align='center'> 
-<img align="center" width="400" src="https://files.catbox.moe/y9su25.png" /> 
+<img align="right" width="400" src="https://files.catbox.moe/87bc0z.png" /> 
+<img align="center" width="400" src="https://files.catbox.moe/hutwdu.png" /> 
 <br>
     <img align="center" width="400" src="https://files.catbox.moe/rk5h2o.gif" " />  
 <br>
