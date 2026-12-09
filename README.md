@@ -14,4 +14,6 @@
 </p>
   <img align="center" width="600" src="https://file.garden/aHWDkfYByAEu2yKC/transparent.png" /> 
   <br> 
-  <a href="https://www.last.fm/user/gluskin"><img align="center" src="https://lastfm-recently-played.vercel.app/api?user=gluskin&footer_style=compact_stats&count=1&width=400&loved=true&header_style=none&bg_color=00000000" alt="what"></a> <img align="center" width="150" src=" https://file.garden/aHWDkfYByAEu2yKC/The_Doorman_card%20(1).png" /> 
+<p align="left">   <a href="https://www.last.fm/user/gluskin"><img align="center" src="https://lastfm-recently-played.vercel.app/api?user=gluskin&footer_style=compact_stats&count=1&width=400&loved=true&header_style=none&bg_color=00000000" alt="what"></a> <img align="center" width="70" src="https://file.garden/aHWDkfYByAEu2yKC/doorman.png" /> 𝖨 𝖾𝗇𝗃𝗈𝗒 𝗉𝗅𝖾𝗇𝗍𝗒 𝗈𝖿 𝗍𝗁𝗂𝗇𝗀𝗌. 𝖨 𝖺𝗆 𝖺 𝗏𝖾𝗋𝗒 𝖻𝗂𝗀 𝖿𝖺𝗇 𝗈𝖿 𝖲𝗁𝗂𝗏 𝖺𝗇𝖽 𝖣𝗋𝗂𝖿𝗍𝖾𝗋.... <br>
+𝖬𝖾𝖽𝗂𝖺 𝗂𝗇𝗍𝖾𝗋𝖾𝗌𝗍𝗌 𝗂𝗇𝖼𝗅𝗎𝖽𝖾 : 𝖣𝖾𝖺𝖽𝗅𝗈𝖼𝗄, 𝖱𝖾𝗌𝗂𝖽𝖾𝗇𝗍 𝖤𝗏𝗂𝗅, 𝖣𝖾𝖺𝖽 𝖡𝗒 𝖣𝖺𝗒𝗅𝗂𝗀𝗁𝗍, 𝖮𝗎𝗍𝗅𝖺𝗌𝗍, 𝖠𝗅𝖺𝗇 𝖶𝖺𝗄𝖾, 𝖥𝗂𝗇𝖺𝗅 𝖥𝖺𝗇𝗍𝖺𝗌𝗒 𝖺𝗇𝖽 𝗈𝗍𝗁𝖾𝗋𝗌.
+</p>
