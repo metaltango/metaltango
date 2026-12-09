@@ -1,7 +1,7 @@
 <div align='center'> 
 <img align="right" width="275" src="https://files.catbox.moe/87bc0z.png" /> 
 <a href="https://baroness.atabook.org/">
-  <img align="left" width="200" src="https://files.catbox.moe/wi7xa5.png" alt="Atabook guestbook">
+  <img align="left" width="175" src="https://files.catbox.moe/wi7xa5.png" alt="Check out here!">
 </a>
 <img align="center" width="300" src="https://files.catbox.moe/0pbilr.png" /> 
 <img align="center" width="300" src="https://files.catbox.moe/wjdcx7.gif" " />
