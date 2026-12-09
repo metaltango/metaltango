@@ -1,5 +1,5 @@
 <div align='center'> 
-<img align="right" width="275" src="https://files.catbox.moe/87bc0z.png" /> 
+<img align="right" width="300" src="https://files.catbox.moe/87bc0z.png" /> 
 <a href="https://baroness.atabook.org/">
   <img align="left" width="175" src="https://files.catbox.moe/wi7xa5.png" alt="Check out here!">
 </a>
