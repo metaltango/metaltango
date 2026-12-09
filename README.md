@@ -3,7 +3,7 @@
 <a href="https://baroness.atabook.org/">
   <img align="left" width="150" src="https://files.catbox.moe/wi7xa5.png" alt="Atabook guestbook">
 </a>
-<img align="left" width="250" src="https://files.catbox.moe/0pbilr.png" /> 
-<img align="left" width="300" src="https://files.catbox.moe/rk5h2o.gif" " />
+<img align="center" width="250" src="https://files.catbox.moe/0pbilr.png" /> 
+<img align="center" width="300" src="https://files.catbox.moe/rk5h2o.gif" " />
 <br>
   <a href="https://www.last.fm/user/gluskin"><img align="center" src="https://lastfm-recently-played.vercel.app/api?user=gluskin&footer_style=compact_stats&count=1&width=400&loved=true&header_style=none&bg_color=00000000" alt="what"></a> 
